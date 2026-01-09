@@ -1,3 +1,7 @@
 Carlos Alberto Cortez Melendez
 Carrera: Infreaestructura de Redes Digitales
 Edad: 22 años 
+
+hobbies: Jugar videojuegos
+Color favorito:  Azul
+Comida: Pizza 
